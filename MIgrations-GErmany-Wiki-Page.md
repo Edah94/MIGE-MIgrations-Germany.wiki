@@ -122,7 +122,7 @@ This first work package focusses on the organisational part of the project. All 
 
 <span dir="">For easier overview of (pre)processing steps of initial data sources, their relations and visualization software, </span>the figure down below displays a simplified workflow from data to presentation tier.
 
-![image](uploads/0625325f8c83258d66edfe7b20f14aa6/image.png)
+![image](https://github.com/Edah94/MIGE-MIgrations-Germany/assets/92268344/ab9e6455-8dab-4245-98de-0b91a3cfadd7)
 
 ## WP4 - Dashboard Development
 
