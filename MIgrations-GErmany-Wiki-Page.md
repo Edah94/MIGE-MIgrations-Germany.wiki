@@ -18,7 +18,8 @@ The MIGE project has been created to show inner and outer country migration of G
 
 This is the overview of the work packages of the **MIGE** project:
 
-![Work_packages](uploads/30917381a3a328cb43dae09dfcb46efb/Work_packages.png)
+![Work_packages](https://github.com/Edah94/MIGE-MIgrations-Germany/assets/92268344/1ee2394f-a9c3-4932-9b31-3b4f313e0bf1)
+
 
 ## WP1 - Project Management
 
