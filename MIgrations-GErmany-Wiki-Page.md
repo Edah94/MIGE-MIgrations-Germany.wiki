@@ -136,7 +136,7 @@ This first work package focusses on the organisational part of the project. All 
 
 <span dir="">Following figure depicts the merging of seven datasets via ArcGIS Pro has resulted into three finished datasets that have furtherly been imported into PostgreSQL database.</span>
 
-![image](https://github.com/Edah94/MIGE-MIgrations-Germany/assets/92268344/bd7f87e8-a686-4a7a-a4bd-3c84225fddaf)
+![image](https://github.com/Edah94/MIGE-MIgrations-Germany/assets/92268344/abc2787b-bd4f-4782-bf65-92313995f303)
 
 #### <span dir="">Publishing Geoservices to the ESRI Geoportal Server</span>
 
